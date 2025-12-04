@@ -3,8 +3,8 @@
 Aplicación web para mejorar el sueño.
 
 ## Instrucciones
-1. Descarga o copia toda la carpeta.
-2. Pon tu logo (`logo.png`) y el sonido (`noti.mp3`) en la carpeta `assets/`.
+1. Descarga.
+2. Extrae la carpeta `assets/`.
 3. Abre `index.html` en tu navegador, ¡y listo!
 
 ## Mejoras
