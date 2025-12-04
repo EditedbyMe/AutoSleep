@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>AutoSleep</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div id="root">
+    <!-- PORTAL INICIO/REGISTRO -->
+    <section id="portal" class="page active page-portal">
+      <div class="login-card">
+        <img src="assets/logo.png" class="logo" onerror="this.style.display='none';" width="10%">
+        <h1 class="brand-title">AutoSleep</h1>
+        <form id="login-form">
+          <input type="text" id="login-user" placeholder="Usuario" autocomplete="username" required>
+          <input type="password" id="login-pass" placeholder="Contraseña" autocomplete="current-password" required>
+          <button type="submit" class="btn btn-main">Iniciar sesión</button>
+        </form>
+        <button id="goto-register" class="btn btn-link">Crear cuenta nueva</button>
+        <div id="portal-msg" class="msg"></div>
+      </div>
+    </section>
+    <!-- PORTAL REGISTRO -->
+    <section id="register" class="page page-register">
+      <div class="login-card">
+        <img src="assets/logo.png" class="logo" onerror="this.style.display='none';" width="10%">
+        <h1 class="brand-title">Registro</h1>
+        <form id="register-form">
+          <input type="text" id="register-user" placeholder="Usuario" autocomplete="username" required>
+          <input type="password" id="register-pass" placeholder="Contraseña" autocomplete="new-password" required>
+          <button type="submit" class="btn btn-main">Registrar</button>
+        </form>
+        <button id="goto-login" class="btn btn-link">Ya tengo cuenta</button>
+        <div id="register-msg" class="msg"></div>
+      </div>
+    </section>
+    <!-- APP INTERIOR -->
+    <section id="app-main" class="page page-app">
+      <nav class="nav-bar">
+        <img src="./assets/logo.png" width="14%"/>
+        <div class="nav-menu">
+          <button data-page="home"  class="nav-btn">Inicio</button>
+          <button data-page="sleep" class="nav-btn">Sueño</button>
+          <button data-page="breaks" class="nav-btn">Descansos</button>
+          <button data-page="streaks" class="nav-btn">Rachas</button>
+          <button data-page="stats"   class="nav-btn">Estadísticas</button>
+          <button data-page="logs"  class="nav-btn">Logs</button>
+          <button data-page="settings" class="nav-btn">Ajustes</button>
+        </div>
+      </nav>
+      <div id="pages-container">
+        <section id="home" class="spage active"></section>
+        <section id="sleep" class="spage"></section>
+        <section id="breaks" class="spage"></section>
+        <section id="streaks" class="spage"></section>
+        <section id="stats" class="spage"></section>
+        <section id="logs" class="spage"></section>
+        <section id="settings" class="spage"></section>
+      </div>
+      <div class="user-bar">
+        <div id="user-greet"></div>
+        <button id="logout" class="btn btn-sm">Salir</button>
+      </div>
+    </section>
+    <div id="notification" class="noti"></div>
+    <audio id="noti-audio" src="assets/noti.mp3" preload="auto"></audio>
+    <div id="modal" class="modal"></div>
+    <div id="tour" class="tour-overlay" style="display:none;"></div>
+</div>
+<script src="db.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
